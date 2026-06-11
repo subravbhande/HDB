@@ -50,6 +50,8 @@ export const birthdayData = {
 
     "आपल्या रोजच्या गप्पा असोत, अचानक सुरू झालेले लांब conversations असोत, एकमेकांना केलेली चिडवाचिडवी असो किंवा दिवसात काय काय झालं याबद्दलच्या चर्चा असोत, तुझ्यासोबत बोलण्यातला वेळ नेहमीच खास वाटतो. ✨ काही लोकांशी बोलणं ही सवय बनते, पण काही लोकांशी बोलणं दिवसाचा सर्वात चांगला भाग बनून जातं, आणि तू त्यापैकीच एक आहेस. ❤️",
 
+    "Happy Birthday to my personal therapist! 😂❤️ The one who patiently listens to absolutely anything and everything I have to say. Thank you for always being there to hear me out, no matter how random or crazy it is. 🛋️✨",
+
     "You are genuinely one of the most amazing people I know. 🌷 तुझं हसणं, तुझा स्वभाव, तुझी kindness, लोकांबद्दलची काळजी आणि प्रत्येक गोष्टीकडे सकारात्मक नजरेने पाहण्याची तुझी सवय खरंच खूप inspiring आहे. 😊 तुझ्यासारख्या लोकांमुळेच आजूबाजूचं वातावरण आनंदी आणि positive राहतं.",
 
     "आज तुझ्या वाढदिवसानिमित्त मनापासून एवढीच इच्छा आहे की तुझी प्रत्येक स्वप्नं पूर्ण व्हावीत, तुला आयुष्यात भरपूर यश मिळावं, आणि तू ज्या गोष्टीसाठी मेहनत करतेस त्याचं तुला सर्वोत्तम फळ मिळावं. 🚀 May this year bring endless happiness, success, peace, good health and beautiful memories into your life. 🌈",
